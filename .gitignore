@@ -1,0 +1,4 @@
+gas-oracle-go
+*.test
+coverage.out
+.env
