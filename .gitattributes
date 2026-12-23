@@ -1,0 +1,3 @@
+*.go linguist-detectable=true linguist-language=Go
+README.md linguist-detectable=false
+LICENSE linguist-detectable=false
